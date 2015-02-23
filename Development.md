@@ -6,6 +6,12 @@
 ## Building
 ## Logging
 
+*Use the log, Luke.*
+
+The Player makes extensive use of logging. It uses the [NLog](https://github.com/NLog/NLog) framework therefor. The configuration can be found in [*NLog.config*](https://github.com/asterics/KeyboardX/blob/master/Player/NLog.config). Feel free to customize the logging level of a single namespace or the whole application to your needs, while you are on a local branch.
+
+The log file itself will be created directly beside the *exe* file of the application (e.g. *KeyboardX\Player\bin\Release\Player.log*). This can again be changed via the [config](https://github.com/asterics/KeyboardX/blob/master/Player/NLog.config). It is highly recommended to use a professional log viewer, like e.g. [LogExpert](http://www.log-expert.de/).
+
 ## TODOs
 
 TODOs are kept as comments directly in the source code, near where they really matter. To keep an overview of which TODOs are most important, there was introduced a prioritization schema:
