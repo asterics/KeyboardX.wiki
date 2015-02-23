@@ -18,6 +18,6 @@ Visual Studio provides a [Task List View](https://msdn.microsoft.com/en-us/libra
 
 ![TODOs in Visual Studio](img/visual-studio-todos.png)
 
-This approach is the most integrated way and has the advantage, that TODOs are near where they really matter. Nevertheless, for abstract, higher level TODOs [GitHub Issues](https://github.com/asterics/KeyboardX/issues) should be used in future.
+This approach is the most integrated way and has the advantage, that TODOs are near where they really matter. Nevertheless, for abstract, higher level TODOs [GitHub Issues](https://github.com/asterics/KeyboardX/issues) should be used in future, as they provide a better workflow and discussion.
 
 ## Versioning
