@@ -5,12 +5,7 @@
 
 ## Building
 
-* After you checked out the repository open the project file (`KeyboardX/Player/Player.csproj`) in Visual Studio. There is no solution file (*.sln*) checked in, because there are difficulties when opening with different versions of Visual Studio.
-
-* Save project map (*.sln* file will be created). Go to *NuGet-Package-Manager* and restore the missing packages.
-
-* Try to build your project. In case references are still missing try the following command in *Package-Manager-Console*. This reinstalls all packages for project *Player*.  
-`Update-Package -Reinstall -ProjectName Player`
+How to build the application in Visual Studio can be found on the [Getting Started](https://github.com/asterics/KeyboardX/wiki/Getting-Started#build-in-visual-studio) page.
 
 ## Logging
 
