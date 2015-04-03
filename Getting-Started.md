@@ -1,15 +1,31 @@
 # Hello KeyboardX!
 
-The easiest way to try out and play around with KeyboardX is by using the [latest release](#latest-release). A more sophisticated way is to [build it in Visual Studio](#build-in-visual-studio). In either way you can already create your [own keyboard](create-own-keyboards) files.
+The easiest way to try out and play around with KeyboardX is by using the [latest release](#latest-release). A more sophisticated way is to [build it in Visual Studio](#build-in-visual-studio). In either way you can already create your [own keyboard](#create-own-keyboards) files.
 
 ## Use Latest Release
 
-Yes.
+If you would like to try out or use KeyboardX without changing the source code follow these steps:
+ 1. Download the zip package
+   - Go to the [latest release site](https://github.com/asterics/KeyboardX/releases/latest)
+   - Under **Downloads** you will find a file called _KeyboardX-Player-v\*.zip_
+   - Download this one
+ 1. Extract the content of the zip file (which will be a folder)
+ 1. The folder contains a __Player.exe__, which can be opened by double-click
+ 1. If you get a security warning, ignore it (of course)
+ 1. Depending on the release there will be shipped one or several keyboard files (e.g. _showboard2.xml_)
+ 1. Open the shipped keyboard file, [create your own](#create-own-keyboards) or look at the [repository](https://github.com/asterics/KeyboardX/tree/master/Keyboards/)
 
 ## Build in Visual Studio
 
-Bla.
+* After you checked out the repository open the project file (`KeyboardX/Player/Player.csproj`) in Visual Studio. There is no solution file (*.sln*) checked in, because there are difficulties when opening with different versions of Visual Studio.
+
+* Save project map (*.sln* file will be created). Go to *NuGet-Package-Manager* and restore the missing packages.
+
+* Try to build your project. In case references are still missing try the following command in *Package-Manager-Console*. This reinstalls all packages for project *Player*.  
+`Update-Package -Reinstall -ProjectName Player`
 
 ## Create Own Keyboards
 
-Use your preferred XML Editor. It should provide help with schema files. This easy typeing alot.
+You can easily create your own keyboard files by using your preferred XML editor. It certainly should bring XML Schema support, because this simplifies typing a lot. You could use Visual Studio for example.
+
+Example keyboards as well as some tools for building keyboards can be found in the [repository](https://github.com/asterics/KeyboardX/tree/master/Keyboards/).
