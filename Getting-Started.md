@@ -26,6 +26,16 @@ If you would like to try out or use KeyboardX without changing the source code f
 
 ## Create Own Keyboards
 
-You can easily create your own keyboard files by using your preferred XML editor. It certainly should bring XML Schema support, because this simplifies typing a lot. You could use Visual Studio for example.
+You can easily create your own keyboard files by using your preferred XML editor. It certainly should bring XML Schema support, because this simplifies typing a lot. You could use Visual Studio for example. Make sure that the root tag contains the latest schema inside of `xsi:noNamespaceSchemaLocation`.
+
+The root tag of your keyboard XML file should look something like this:
+```xml
+<keyboard
+    xmlns="http://www.jku.at/iis/KeyboardX"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/dev1-commented.xsd"
+    version="20150101"
+>
+```
 
 Example keyboards as well as some tools for building keyboards can be found in the [repository](https://github.com/asterics/KeyboardX/tree/master/Keyboards/).
