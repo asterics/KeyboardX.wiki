@@ -1,3 +1,5 @@
+Here you can find some development hints you should better read before starting.
+
 1. [Building](#building)
 1. [Logging](#logging)
 1. [TODOs](#todos)
