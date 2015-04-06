@@ -17,12 +17,20 @@ If you would like to try out or use KeyboardX without changing the source code f
 
 ## Build in Visual Studio
 
-* After you checked out the repository open the project file (`KeyboardX/Player/Player.csproj`) in Visual Studio. There is no solution file (*.sln*) checked in, because there are difficulties when opening with different versions of Visual Studio.
+ 1. Clone the repository from `git@github.com:asterics/KeyboardX.git`
+ 1. Open the project file (`KeyboardX/Player/Player.csproj`) in Visual Studio
 
-* Save project map (*.sln* file will be created). Go to *NuGet-Package-Manager* and restore the missing packages.
+    There is no solution file (`.sln`) checked in, because there are difficulties when opening with different versions of Visual Studio.
 
-* Try to build your project. In case references are still missing try the following command in *Package-Manager-Console*. This reinstalls all packages for project *Player*.  
-`Update-Package -Reinstall -ProjectName Player`
+ 1. _Save All_ __now__ by pressing `Ctrl` + `Shift` + `S`  (`.sln` file will be created)
+ 1. Go to *NuGet-Package-Manager* and restore the missing packages
+    ![nuget manager restore packages](img/nuget-manager-restore-packages.png)
+ 1. Try to build your project
+
+    In case references are still missing try the following command in *Package-Manager-Console*. This reinstalls all packages for project `Player`.
+```console
+Update-Package -Reinstall -ProjectName Player
+```
 
 ## Create Own Keyboards
 
