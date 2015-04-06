@@ -1,4 +1,4 @@
-Here you can find some screenshots of keyboard files that are also available in the repository.
+Here you can find some screenshots of keyboard files that are also available in the [repository](https://github.com/asterics/KeyboardX/tree/master/Keyboards).
 
 ## showboard2
 
