@@ -17,7 +17,7 @@ If you would like to try out or use KeyboardX without changing the source code f
 
 ## Build in Visual Studio
 
- 1. Clone the repository from `git@github.com:asterics/KeyboardX.git`
+ 1. Clone the repository from `https://github.com/asterics/KeyboardX.git`
  1. Open the project file (`KeyboardX/Player/Player.csproj`) in Visual Studio
 
     There is no solution file (`.sln`) checked in, because there are difficulties when opening with different versions of Visual Studio.
