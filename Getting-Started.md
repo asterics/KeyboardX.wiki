@@ -28,9 +28,16 @@ If you would like to try out or use KeyboardX without changing the source code f
  1. Try to build your project
 
     In case references are still missing try the following command in *Package-Manager-Console*. This reinstalls all packages for project `Player`.
-```console
-Update-Package -Reinstall -ProjectName Player
-```
+
+   ```console
+   Update-Package -Reinstall -ProjectName Player
+   ```
+
+ 1. To avoid debug messages for `OperationCanceledException`s untick the checkbox under menu *Debug* - *Exceptions* like in the following screenshot.
+
+   ![ignore ThreadAbortExceptions](img/debug-threadabortexception.png)
+
+   You can also do that the first time the exception is caught by Visual Studio. Some background about this exception can be found [here](https://msdn.microsoft.com/en-us/library/dd537607.aspx).
 
 ## Create Own Keyboards
 
